@@ -1,70 +1,76 @@
 <!DOCTYPE html>
 <html lang="cs">
 <head>
-  <meta charset="UTF-8">
+  <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>O mně - Na hřebenech</title>
-  <link rel="icon" href="img/favicon.svg">
+  <title>O mně | Na hřebenech</title>
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link href="https://fonts.googleapis.com/css2?family=Bitter:wght@600;800&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
   <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
   <link href="css/style.css" rel="stylesheet">
 </head>
 <body>
-
-<nav class="navbar navbar-expand-lg navbar-dark bg-success">
-  <div class="container">
-    <a class="navbar-brand logo" href="index.html"><i class="bi bi-triangle"></i> Na hřebenech</a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse" id="menu">
-      <ul class="navbar-nav ms-auto">
-        <li class="nav-item"><a class="nav-link" href="index.html"><i class="bi bi-house"></i> Úvod</a></li>
-        <li class="nav-item"><a class="nav-link active" href="o-mne.html"><i class="bi bi-person"></i> O mně</a></li>
-        <li class="nav-item"><a class="nav-link" href="tury.html"><i class="bi bi-table"></i> Túry</a></li>
-        <li class="nav-item"><a class="nav-link" href="vybava.html"><i class="bi bi-backpack"></i> Výbava</a></li>
-        <li class="nav-item"><a class="nav-link" href="galerie.html"><i class="bi bi-image"></i> Galerie</a></li>
-        <li class="nav-item"><a class="nav-link" href="prihlaska.html"><i class="bi bi-pencil"></i> Přihláška</a></li>
-        <li class="nav-item"><a class="nav-link" href="kontakt.html"><i class="bi bi-envelope"></i> Kontakt</a></li>
-      </ul>
+  <nav class="navbar navbar-expand-lg navbar-dark navbar-nh sticky-top">
+    <div class="container">
+      <a class="navbar-brand brand-text" href="index.html"><i class="bi bi-triangle-half"></i> Na hřebenech<small>turistický deník</small></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html"><i class="bi bi-house-door"></i> Úvod</a></li>
+          <li class="nav-item"><a class="nav-link active" href="o-mne.html"><i class="bi bi-person"></i> O mně</a></li>
+          <li class="nav-item"><a class="nav-link" href="tury.html"><i class="bi bi-journal-text"></i> Deník túr</a></li>
+          <li class="nav-item"><a class="nav-link" href="vybava.html"><i class="bi bi-backpack"></i> Výbava</a></li>
+          <li class="nav-item"><a class="nav-link" href="galerie.html"><i class="bi bi-images"></i> Galerie</a></li>
+          <li class="nav-item"><a class="nav-link" href="prihlaska.html"><i class="bi bi-pencil-square"></i> Přihláška</a></li>
+          <li class="nav-item"><a class="nav-link" href="kontakt.html"><i class="bi bi-envelope"></i> Kontakt</a></li>
+        </ul>
+      </div>
     </div>
-  </div>
-</nav>
-
-<div class="container mt-3">
-  <nav aria-label="breadcrumb">
-    <ol class="breadcrumb">
-      <li class="breadcrumb-item"><a href="index.html">Úvod</a></li>
-      <li class="breadcrumb-item active">O mně</li>
-    </ol>
   </nav>
-</div>
-
-<div class="container">
-  <h1>O mně</h1>
-  <div class="row">
-    <div class="col-md-8">
-      <p>Jsem student a ve volném čase chodím po horách. S turistikou jsem začal v roce 2024, když mě kamarádi vzali na Sněžku. Od té doby chodím skoro každý měsíc.</p>
-      <p>Nejvíc mě baví hory, protože je tam klid a hezké výhledy. Na túry chodím buď sám, nebo s kamarády.</p>
-      <h4>Kde jsem už byl</h4>
-      <ul class="list-group mb-3">
-        <li class="list-group-item">Krkonoše</li>
-        <li class="list-group-item">Jeseníky</li>
-        <li class="list-group-item">Beskydy</li>
-        <li class="list-group-item">Šumava</li>
-        <li class="list-group-item">Vysoké Tatry</li>
-      </ul>
+  <header class="page-header">
+    <div class="container">
+      <nav aria-label="breadcrumb">
+        <ol class="breadcrumb mb-2">
+          <li class="breadcrumb-item"><a href="index.html">Úvod</a></li>
+          <li class="breadcrumb-item active" aria-current="page">O mně</li>
+        </ol>
+      </nav>
+      <h1>O mně</h1>
+      <p class="lead mb-0">Kdo píše tenhle deník.</p>
     </div>
-    <div class="col-md-4">
-      <img src="img/hory-rano.svg" class="img-fluid rounded" alt="hory">
+  </header>
+
+  <main class="container my-5">
+    <div class="row g-4">
+      <div class="col-lg-7">
+        <p>S turistikou jsem začal v lednu 2024, když mě kamarádi vytáhli na Sněžku. Od té doby chodím zhruba dvakrát za měsíc a každou túru si zapisuju.</p>
+        <ul class="list-group mb-4">
+          <li class="list-group-item"><i class="bi bi-sunrise"></i> Nejradši chodím brzy ráno, kdy je na hřebenech klid.</li>
+          <li class="list-group-item"><i class="bi bi-map"></i> Trasy si plánuju sám na mapě.</li>
+          <li class="list-group-item"><i class="bi bi-cup-hot"></i> Na každé túře musí být zastávka na chatě.</li>
+        </ul>
+        <div class="accordion" id="roky">
+          <div class="accordion-item">
+            <h2 class="accordion-header"><button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#rok1">2024 – první sezóna</button></h2>
+            <div id="rok1" class="accordion-collapse collapse show" data-bs-parent="#roky"><div class="accordion-body">První túry, Krkonoše a Beskydy.</div></div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#rok2">2025 – Tatry</button></h2>
+            <div id="rok2" class="accordion-collapse collapse" data-bs-parent="#roky"><div class="accordion-body">Výstup na Rysy a Kriváň.</div></div>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-5">
+        <img src="img/hory-rano.svg" class="img-fluid rounded" alt="Hory">
+      </div>
     </div>
-  </div>
-</div>
-
-<footer class="bg-dark text-white text-center p-3 mt-5">
-  Na hřebenech &copy; 2026 - semestrální práce
-</footer>
-
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  </main>
+  <footer class="py-4 mt-5 text-center">
+    <i class="bi bi-triangle-half"></i> Na hřebenech &copy; 2026 – semestrální práce
+  </footer>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>

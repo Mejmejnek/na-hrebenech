@@ -1,62 +1,72 @@
 <!DOCTYPE html>
 <html lang="cs">
 <head>
-  <meta charset="UTF-8">
+  <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Kontakt - Na hřebenech</title>
-  <link rel="icon" href="img/favicon.svg">
+  <title>Kontakt | Na hřebenech</title>
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link href="https://fonts.googleapis.com/css2?family=Bitter:wght@600;800&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
   <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
   <link href="css/style.css" rel="stylesheet">
 </head>
 <body>
-
-<nav class="navbar navbar-expand-lg navbar-dark bg-success">
-  <div class="container">
-    <a class="navbar-brand logo" href="index.html"><i class="bi bi-triangle"></i> Na hřebenech</a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse" id="menu">
-      <ul class="navbar-nav ms-auto">
-        <li class="nav-item"><a class="nav-link" href="index.html"><i class="bi bi-house"></i> Úvod</a></li>
-        <li class="nav-item"><a class="nav-link" href="o-mne.html"><i class="bi bi-person"></i> O mně</a></li>
-        <li class="nav-item"><a class="nav-link" href="tury.html"><i class="bi bi-table"></i> Túry</a></li>
-        <li class="nav-item"><a class="nav-link" href="vybava.html"><i class="bi bi-backpack"></i> Výbava</a></li>
-        <li class="nav-item"><a class="nav-link" href="galerie.html"><i class="bi bi-image"></i> Galerie</a></li>
-        <li class="nav-item"><a class="nav-link" href="prihlaska.html"><i class="bi bi-pencil"></i> Přihláška</a></li>
-        <li class="nav-item"><a class="nav-link active" href="kontakt.html"><i class="bi bi-envelope"></i> Kontakt</a></li>
-      </ul>
+  <nav class="navbar navbar-expand-lg navbar-dark navbar-nh sticky-top">
+    <div class="container">
+      <a class="navbar-brand brand-text" href="index.html"><i class="bi bi-triangle-half"></i> Na hřebenech<small>turistický deník</small></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html"><i class="bi bi-house-door"></i> Úvod</a></li>
+          <li class="nav-item"><a class="nav-link" href="o-mne.html"><i class="bi bi-person"></i> O mně</a></li>
+          <li class="nav-item"><a class="nav-link" href="tury.html"><i class="bi bi-journal-text"></i> Deník túr</a></li>
+          <li class="nav-item"><a class="nav-link" href="vybava.html"><i class="bi bi-backpack"></i> Výbava</a></li>
+          <li class="nav-item"><a class="nav-link" href="galerie.html"><i class="bi bi-images"></i> Galerie</a></li>
+          <li class="nav-item"><a class="nav-link" href="prihlaska.html"><i class="bi bi-pencil-square"></i> Přihláška</a></li>
+          <li class="nav-item"><a class="nav-link active" href="kontakt.html"><i class="bi bi-envelope"></i> Kontakt</a></li>
+        </ul>
+      </div>
     </div>
-  </div>
-</nav>
-
-<div class="container mt-3">
-  <nav aria-label="breadcrumb">
-    <ol class="breadcrumb">
-      <li class="breadcrumb-item"><a href="index.html">Úvod</a></li>
-      <li class="breadcrumb-item active">Kontakt</li>
-    </ol>
   </nav>
-</div>
-
-<div class="container">
-  <h1>Kontakt</h1>
-  <p>Když mi chcete něco napsat, použijte e-mail nebo sociální sítě.</p>
-  <div class="card mb-3" style="max-width: 400px;">
-    <div class="card-body">
-      <p><i class="bi bi-envelope"></i> ahoj@na-hrebenech.cz</p>
-      <p><i class="bi bi-geo-alt"></i> Praha</p>
-      <a href="#" class="btn btn-danger"><i class="bi bi-instagram"></i> Instagram</a>
-      <a href="#" class="btn btn-primary"><i class="bi bi-facebook"></i> Facebook</a>
+  <header class="page-header">
+    <div class="container">
+      <nav aria-label="breadcrumb">
+        <ol class="breadcrumb mb-2">
+          <li class="breadcrumb-item"><a href="index.html">Úvod</a></li>
+          <li class="breadcrumb-item active" aria-current="page">Kontakt</li>
+        </ol>
+      </nav>
+      <h1>Kontakt</h1>
+      <p class="lead mb-0">Napiš mi.</p>
     </div>
-  </div>
-</div>
+  </header>
 
-<footer class="bg-dark text-white text-center p-3 mt-5">
-  Na hřebenech &copy; 2026 - semestrální práce
-</footer>
-
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <main class="container my-5">
+    <div class="row g-4">
+      <div class="col-md-6">
+        <div class="card h-100 p-4 text-center">
+          <h2 class="h5"><i class="bi bi-envelope"></i> E-mail</h2>
+          <p>ahoj@na-hrebenech.cz</p>
+          <a href="mailto:ahoj@na-hrebenech.cz" class="btn btn-primary"><i class="bi bi-send"></i> Napsat e-mail</a>
+        </div>
+      </div>
+      <div class="col-md-6">
+        <div class="card h-100 p-4 text-center">
+          <h2 class="h5"><i class="bi bi-instagram"></i> Sociální sítě</h2>
+          <p>Fotky z výletů.</p>
+          <div>
+            <a href="#" class="btn btn-outline-danger"><i class="bi bi-instagram"></i> Instagram</a>
+            <a href="#" class="btn btn-outline-primary"><i class="bi bi-facebook"></i> Facebook</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+  <footer class="py-4 mt-5 text-center">
+    <i class="bi bi-triangle-half"></i> Na hřebenech &copy; 2026 – semestrální práce
+  </footer>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>

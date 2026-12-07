@@ -1,123 +1,126 @@
 <!DOCTYPE html>
 <html lang="cs">
 <head>
-  <meta charset="UTF-8">
+  <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Túry - Na hřebenech</title>
-  <link rel="icon" href="img/favicon.svg">
+  <title>Deník túr | Na hřebenech</title>
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link href="https://fonts.googleapis.com/css2?family=Bitter:wght@600;800&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
   <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
   <link href="https://cdn.datatables.net/2.1.8/css/dataTables.bootstrap5.min.css" rel="stylesheet">
   <link href="css/style.css" rel="stylesheet">
 </head>
 <body>
-
-<nav class="navbar navbar-expand-lg navbar-dark bg-success">
-  <div class="container">
-    <a class="navbar-brand logo" href="index.html"><i class="bi bi-triangle"></i> Na hřebenech</a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse" id="menu">
-      <ul class="navbar-nav ms-auto">
-        <li class="nav-item"><a class="nav-link" href="index.html"><i class="bi bi-house"></i> Úvod</a></li>
-        <li class="nav-item"><a class="nav-link" href="o-mne.html"><i class="bi bi-person"></i> O mně</a></li>
-        <li class="nav-item"><a class="nav-link active" href="tury.html"><i class="bi bi-table"></i> Túry</a></li>
-        <li class="nav-item"><a class="nav-link" href="vybava.html"><i class="bi bi-backpack"></i> Výbava</a></li>
-        <li class="nav-item"><a class="nav-link" href="galerie.html"><i class="bi bi-image"></i> Galerie</a></li>
-        <li class="nav-item"><a class="nav-link" href="prihlaska.html"><i class="bi bi-pencil"></i> Přihláška</a></li>
-        <li class="nav-item"><a class="nav-link" href="kontakt.html"><i class="bi bi-envelope"></i> Kontakt</a></li>
-      </ul>
+  <nav class="navbar navbar-expand-lg navbar-dark navbar-nh sticky-top">
+    <div class="container">
+      <a class="navbar-brand brand-text" href="index.html"><i class="bi bi-triangle-half"></i> Na hřebenech<small>turistický deník</small></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html"><i class="bi bi-house-door"></i> Úvod</a></li>
+          <li class="nav-item"><a class="nav-link" href="o-mne.html"><i class="bi bi-person"></i> O mně</a></li>
+          <li class="nav-item"><a class="nav-link active" href="tury.html"><i class="bi bi-journal-text"></i> Deník túr</a></li>
+          <li class="nav-item"><a class="nav-link" href="vybava.html"><i class="bi bi-backpack"></i> Výbava</a></li>
+          <li class="nav-item"><a class="nav-link" href="galerie.html"><i class="bi bi-images"></i> Galerie</a></li>
+          <li class="nav-item"><a class="nav-link" href="prihlaska.html"><i class="bi bi-pencil-square"></i> Přihláška</a></li>
+          <li class="nav-item"><a class="nav-link" href="kontakt.html"><i class="bi bi-envelope"></i> Kontakt</a></li>
+        </ul>
+      </div>
     </div>
-  </div>
-</nav>
-
-<div class="container mt-3">
-  <nav aria-label="breadcrumb">
-    <ol class="breadcrumb">
-      <li class="breadcrumb-item"><a href="index.html">Úvod</a></li>
-      <li class="breadcrumb-item active">Túry</li>
-    </ol>
   </nav>
-</div>
+  <header class="page-header">
+    <div class="container">
+      <nav aria-label="breadcrumb">
+        <ol class="breadcrumb mb-2">
+          <li class="breadcrumb-item"><a href="index.html">Úvod</a></li>
+          <li class="breadcrumb-item active" aria-current="page">Deník túr</li>
+        </ol>
+      </nav>
+      <h1>Deník túr</h1>
+      <p class="lead mb-0">Všechny moje túry. Klikni na sloupec pro řazení, nebo hledej.</p>
+    </div>
+  </header>
 
-<div class="container">
-  <h1>Moje túry</h1>
-  <p>Tady jsou všechny túry, na kterých jsem byl. Dá se v nich hledat a řadit.</p>
-  <table id="tabulka" class="table table-striped">
-    <thead>
-      <tr><th>#</th><th>Datum</th><th>Trasa</th><th>Pohoří</th><th>Km</th><th>Převýšení (m)</th><th>Náročnost</th></tr>
-    </thead>
-    <tbody>
-      <tr><td>1</td><td>13. 1. 2024</td><td>Na Sněžku zimní cestou</td><td>Krkonoše</td><td>14.2</td><td>1050</td><td>Náročná</td></tr>
-      <tr><td>2</td><td>27. 1. 2024</td><td>Kolem Černé hory</td><td>Krkonoše</td><td>11.5</td><td>640</td><td>Střední</td></tr>
-      <tr><td>3</td><td>10. 2. 2024</td><td>Lysá hora od Ostravice</td><td>Beskydy</td><td>16.8</td><td>1020</td><td>Náročná</td></tr>
-      <tr><td>4</td><td>24. 2. 2024</td><td>Radhošť a Pustevny</td><td>Beskydy</td><td>13.4</td><td>720</td><td>Střední</td></tr>
-      <tr><td>5</td><td>9. 3. 2024</td><td>Ještěd hřebenovkou</td><td>Ještědský hřbet</td><td>12.9</td><td>690</td><td>Střední</td></tr>
-      <tr><td>6</td><td>23. 3. 2024</td><td>Prachovské skály</td><td>Český ráj</td><td>9.6</td><td>260</td><td>Lehká</td></tr>
-      <tr><td>7</td><td>6. 4. 2024</td><td>Hruboskalsko a Trosky</td><td>Český ráj</td><td>17.3</td><td>420</td><td>Střední</td></tr>
-      <tr><td>8</td><td>20. 4. 2024</td><td>Pravčická brána</td><td>České Švýcarsko</td><td>15.1</td><td>610</td><td>Střední</td></tr>
-      <tr><td>9</td><td>4. 5. 2024</td><td>Šumavské pláně a Boubín</td><td>Šumava</td><td>13.7</td><td>560</td><td>Střední</td></tr>
-      <tr><td>10</td><td>18. 5. 2024</td><td>Pradědem přes Ovčárnu</td><td>Jeseníky</td><td>18.5</td><td>920</td><td>Náročná</td></tr>
-      <tr><td>11</td><td>1. 6. 2024</td><td>Králický Sněžník</td><td>Králický Sněžník</td><td>19.2</td><td>1000</td><td>Náročná</td></tr>
-      <tr><td>12</td><td>15. 6. 2024</td><td>Bílé Karpaty – Velká Javořina</td><td>Bílé Karpaty</td><td>14</td><td>640</td><td>Střední</td></tr>
-      <tr><td>13</td><td>29. 6. 2024</td><td>Pálava – Děvičky a Děvín</td><td>Pálava</td><td>11.3</td><td>420</td><td>Lehká</td></tr>
-      <tr><td>14</td><td>13. 7. 2024</td><td>Krkonošská hřebenovka</td><td>Krkonoše</td><td>24.6</td><td>980</td><td>Náročná</td></tr>
-      <tr><td>15</td><td>14. 7. 2024</td><td>Pramen Labe a Labský důl</td><td>Krkonoše</td><td>15.8</td><td>720</td><td>Střední</td></tr>
-      <tr><td>16</td><td>27. 7. 2024</td><td>Plechý a Plešné jezero</td><td>Šumava</td><td>16.4</td><td>640</td><td>Střední</td></tr>
-      <tr><td>17</td><td>10. 8. 2024</td><td>Smrk z Nového Města</td><td>Jizerské hory</td><td>12.1</td><td>760</td><td>Střední</td></tr>
-      <tr><td>18</td><td>24. 8. 2024</td><td>Jizerka a Bukovec</td><td>Jizerské hory</td><td>13.5</td><td>380</td><td>Lehká</td></tr>
-      <tr><td>19</td><td>7. 9. 2024</td><td>Milešovka</td><td>České středohoří</td><td>8.4</td><td>520</td><td>Střední</td></tr>
-      <tr><td>20</td><td>21. 9. 2024</td><td>Lovoš a Kletečná</td><td>České středohoří</td><td>10.7</td><td>590</td><td>Střední</td></tr>
-      <tr><td>21</td><td>5. 10. 2024</td><td>Kokořínsko – Pokličky</td><td>Kokořínsko</td><td>14.9</td><td>310</td><td>Lehká</td></tr>
-      <tr><td>22</td><td>19. 10. 2024</td><td>Klínovec a Božídarské rašeliniště</td><td>Krušné hory</td><td>15.6</td><td>410</td><td>Lehká</td></tr>
-      <tr><td>23</td><td>2. 11. 2024</td><td>Brdy – Tok a Praha</td><td>Brdy</td><td>17.8</td><td>480</td><td>Střední</td></tr>
-      <tr><td>24</td><td>16. 11. 2024</td><td>Karlštejn a Velká Amerika</td><td>Český kras</td><td>13.2</td><td>360</td><td>Lehká</td></tr>
-      <tr><td>25</td><td>30. 11. 2024</td><td>Svatý Jan pod Skalou</td><td>Český kras</td><td>12</td><td>330</td><td>Lehká</td></tr>
-      <tr><td>26</td><td>14. 12. 2024</td><td>Kozákov – adventní výstup</td><td>Podkrkonoší</td><td>11.6</td><td>540</td><td>Střední</td></tr>
-      <tr><td>27</td><td>11. 1. 2025</td><td>Luční bouda na sněžnicích</td><td>Krkonoše</td><td>13.9</td><td>780</td><td>Náročná</td></tr>
-      <tr><td>28</td><td>25. 1. 2025</td><td>Smrk – Lukšinec – Knehyně</td><td>Beskydy</td><td>18.1</td><td>1150</td><td>Náročná</td></tr>
-      <tr><td>29</td><td>8. 2. 2025</td><td>Kozí hřbety</td><td>Krkonoše</td><td>12.4</td><td>690</td><td>Náročná</td></tr>
-      <tr><td>30</td><td>22. 2. 2025</td><td>Javorový vrch</td><td>Beskydy</td><td>10.8</td><td>680</td><td>Střední</td></tr>
-      <tr><td>31</td><td>8. 3. 2025</td><td>Tišice – Mělník po Labi</td><td>Polabí</td><td>19.5</td><td>120</td><td>Lehká</td></tr>
-      <tr><td>32</td><td>22. 3. 2025</td><td>Brdatka a Koníček</td><td>Křivoklátsko</td><td>14.3</td><td>450</td><td>Střední</td></tr>
-      <tr><td>33</td><td>5. 4. 2025</td><td>Adršpašské skály</td><td>Broumovsko</td><td>10.2</td><td>280</td><td>Lehká</td></tr>
-      <tr><td>34</td><td>19. 4. 2025</td><td>Broumovské stěny – Hvězda</td><td>Broumovsko</td><td>15.7</td><td>520</td><td>Střední</td></tr>
-      <tr><td>35</td><td>3. 5. 2025</td><td>Bezděz</td><td>Máchův kraj</td><td>16.1</td><td>410</td><td>Střední</td></tr>
-      <tr><td>36</td><td>17. 5. 2025</td><td>Velký Šišák a Kaliště</td><td>Českomoravská vrchovina</td><td>12.7</td><td>330</td><td>Lehká</td></tr>
-      <tr><td>37</td><td>31. 5. 2025</td><td>Žďárské vrchy – Devět skal</td><td>Žďárské vrchy</td><td>14.6</td><td>420</td><td>Střední</td></tr>
-      <tr><td>38</td><td>14. 6. 2025</td><td>Ostružná – Šerák – Keprník</td><td>Jeseníky</td><td>17.9</td><td>860</td><td>Náročná</td></tr>
-      <tr><td>39</td><td>28. 6. 2025</td><td>Vysoká hole a Velký kotel</td><td>Jeseníky</td><td>20.3</td><td>1040</td><td>Náročná</td></tr>
-      <tr><td>40</td><td>12. 7. 2025</td><td>Rysy (výlet do Tater)</td><td>Vysoké Tatry</td><td>18.4</td><td>1250</td><td>Náročná</td></tr>
-      <tr><td>41</td><td>13. 7. 2025</td><td>Kriváň</td><td>Vysoké Tatry</td><td>15.2</td><td>1390</td><td>Náročná</td></tr>
-      <tr><td>42</td><td>26. 7. 2025</td><td>Třístoličník</td><td>Šumava</td><td>14.8</td><td>540</td><td>Střední</td></tr>
-      <tr><td>43</td><td>9. 8. 2025</td><td>Velký Javor</td><td>Šumava (Bavorsko)</td><td>16.6</td><td>820</td><td>Náročná</td></tr>
-      <tr><td>44</td><td>23. 8. 2025</td><td>Ještěd – Ještědka a Hlubocký hřbet</td><td>Ještědský hřbet</td><td>13.1</td><td>610</td><td>Střední</td></tr>
-      <tr><td>45</td><td>6. 9. 2025</td><td>Hřebenovka Krušných hor</td><td>Krušné hory</td><td>22.7</td><td>640</td><td>Náročná</td></tr>
-      <tr><td>46</td><td>20. 9. 2025</td><td>Tiské stěny</td><td>Labské pískovce</td><td>8.9</td><td>210</td><td>Lehká</td></tr>
-      <tr><td>47</td><td>4. 10. 2025</td><td>Děčínský Sněžník</td><td>Labské pískovce</td><td>10.5</td><td>370</td><td>Lehká</td></tr>
-      <tr><td>48</td><td>18. 10. 2025</td><td>Sněžka podzimní – Obří důl</td><td>Krkonoše</td><td>16.3</td><td>1020</td><td>Náročná</td></tr>
-      <tr><td>49</td><td>1. 11. 2025</td><td>Kraví hora a Babí lom</td><td>Drahanská vrchovina</td><td>11.9</td><td>390</td><td>Lehká</td></tr>
-      <tr><td>50</td><td>15. 11. 2025</td><td>Macocha a Pustý žleb</td><td>Moravský kras</td><td>13.4</td><td>350</td><td>Lehká</td></tr>
-      <tr><td>51</td><td>29. 11. 2025</td><td>Hostýn a Kelčský Javorník</td><td>Hostýnské vrchy</td><td>17.2</td><td>760</td><td>Střední</td></tr>
-      <tr><td>52</td><td>13. 12. 2025</td><td>Velký Blaník</td><td>Podblanicko</td><td>9.1</td><td>280</td><td>Lehká</td></tr>
-      <tr><td>53</td><td>10. 1. 2026</td><td>Lysá hora na skialpech</td><td>Beskydy</td><td>12.8</td><td>900</td><td>Náročná</td></tr>
-      <tr><td>54</td><td>24. 1. 2026</td><td>Zlaté návrší a Vrbatova bouda</td><td>Krkonoše</td><td>10.6</td><td>420</td><td>Střední</td></tr>
-      <tr><td>55</td><td>7. 2. 2026</td><td>Klínovec za úplňku</td><td>Krušné hory</td><td>9.8</td><td>470</td><td>Střední</td></tr>
-    </tbody>
-  </table>
-</div>
-
-<footer class="bg-dark text-white text-center p-3 mt-5">
-  Na hřebenech &copy; 2026 - semestrální práce
-</footer>
-
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
-<script src="https://cdn.datatables.net/2.1.8/js/dataTables.min.js"></script>
-<script src="https://cdn.datatables.net/2.1.8/js/dataTables.bootstrap5.min.js"></script>
-<script>
-  new DataTable('#tabulka');
-</script>
+  <main class="container my-5">
+    <div class="card">
+      <div class="card-body table-responsive">
+        <table id="tabulka" class="table table-striped table-hover w-100">
+          <thead class="table-dark">
+            <tr><th>Datum</th><th>Trasa</th><th>Pohoří</th><th>Délka (km)</th><th>Převýšení (m)</th><th>Náročnost</th></tr>
+          </thead>
+          <tbody>
+          <tr><td data-order="2024-01-13">13. 1. 2024</td><td>Na Sněžku zimní cestou</td><td>Krkonoše</td><td>14.2</td><td>1050</td><td><span class="badge text-bg-danger">Náročná</span></td></tr>
+          <tr><td data-order="2024-01-27">27. 1. 2024</td><td>Kolem Černé hory</td><td>Krkonoše</td><td>11.5</td><td>640</td><td><span class="badge text-bg-warning">Střední</span></td></tr>
+          <tr><td data-order="2024-02-10">10. 2. 2024</td><td>Lysá hora od Ostravice</td><td>Beskydy</td><td>16.8</td><td>1020</td><td><span class="badge text-bg-danger">Náročná</span></td></tr>
+          <tr><td data-order="2024-02-24">24. 2. 2024</td><td>Radhošť a Pustevny</td><td>Beskydy</td><td>13.4</td><td>720</td><td><span class="badge text-bg-warning">Střední</span></td></tr>
+          <tr><td data-order="2024-03-09">9. 3. 2024</td><td>Ještěd hřebenovkou</td><td>Ještědský hřbet</td><td>12.9</td><td>690</td><td><span class="badge text-bg-warning">Střední</span></td></tr>
+          <tr><td data-order="2024-03-23">23. 3. 2024</td><td>Prachovské skály</td><td>Český ráj</td><td>9.6</td><td>260</td><td><span class="badge text-bg-success">Lehká</span></td></tr>
+          <tr><td data-order="2024-04-06">6. 4. 2024</td><td>Hruboskalsko a Trosky</td><td>Český ráj</td><td>17.3</td><td>420</td><td><span class="badge text-bg-warning">Střední</span></td></tr>
+          <tr><td data-order="2024-04-20">20. 4. 2024</td><td>Pravčická brána</td><td>České Švýcarsko</td><td>15.1</td><td>610</td><td><span class="badge text-bg-warning">Střední</span></td></tr>
+          <tr><td data-order="2024-05-04">4. 5. 2024</td><td>Šumavské pláně a Boubín</td><td>Šumava</td><td>13.7</td><td>560</td><td><span class="badge text-bg-warning">Střední</span></td></tr>
+          <tr><td data-order="2024-05-18">18. 5. 2024</td><td>Pradědem přes Ovčárnu</td><td>Jeseníky</td><td>18.5</td><td>920</td><td><span class="badge text-bg-danger">Náročná</span></td></tr>
+          <tr><td data-order="2024-06-01">1. 6. 2024</td><td>Králický Sněžník</td><td>Králický Sněžník</td><td>19.2</td><td>1000</td><td><span class="badge text-bg-danger">Náročná</span></td></tr>
+          <tr><td data-order="2024-06-15">15. 6. 2024</td><td>Bílé Karpaty – Velká Javořina</td><td>Bílé Karpaty</td><td>14</td><td>640</td><td><span class="badge text-bg-warning">Střední</span></td></tr>
+          <tr><td data-order="2024-06-29">29. 6. 2024</td><td>Pálava – Děvičky a Děvín</td><td>Pálava</td><td>11.3</td><td>420</td><td><span class="badge text-bg-success">Lehká</span></td></tr>
+          <tr><td data-order="2024-07-13">13. 7. 2024</td><td>Krkonošská hřebenovka</td><td>Krkonoše</td><td>24.6</td><td>980</td><td><span class="badge text-bg-danger">Náročná</span></td></tr>
+          <tr><td data-order="2024-07-14">14. 7. 2024</td><td>Pramen Labe a Labský důl</td><td>Krkonoše</td><td>15.8</td><td>720</td><td><span class="badge text-bg-warning">Střední</span></td></tr>
+          <tr><td data-order="2024-07-27">27. 7. 2024</td><td>Plechý a Plešné jezero</td><td>Šumava</td><td>16.4</td><td>640</td><td><span class="badge text-bg-warning">Střední</span></td></tr>
+          <tr><td data-order="2024-08-10">10. 8. 2024</td><td>Smrk z Nového Města</td><td>Jizerské hory</td><td>12.1</td><td>760</td><td><span class="badge text-bg-warning">Střední</span></td></tr>
+          <tr><td data-order="2024-08-24">24. 8. 2024</td><td>Jizerka a Bukovec</td><td>Jizerské hory</td><td>13.5</td><td>380</td><td><span class="badge text-bg-success">Lehká</span></td></tr>
+          <tr><td data-order="2024-09-07">7. 9. 2024</td><td>Milešovka</td><td>České středohoří</td><td>8.4</td><td>520</td><td><span class="badge text-bg-warning">Střední</span></td></tr>
+          <tr><td data-order="2024-09-21">21. 9. 2024</td><td>Lovoš a Kletečná</td><td>České středohoří</td><td>10.7</td><td>590</td><td><span class="badge text-bg-warning">Střední</span></td></tr>
+          <tr><td data-order="2024-10-05">5. 10. 2024</td><td>Kokořínsko – Pokličky</td><td>Kokořínsko</td><td>14.9</td><td>310</td><td><span class="badge text-bg-success">Lehká</span></td></tr>
+          <tr><td data-order="2024-10-19">19. 10. 2024</td><td>Klínovec a Božídarské rašeliniště</td><td>Krušné hory</td><td>15.6</td><td>410</td><td><span class="badge text-bg-success">Lehká</span></td></tr>
+          <tr><td data-order="2024-11-02">2. 11. 2024</td><td>Brdy – Tok a Praha</td><td>Brdy</td><td>17.8</td><td>480</td><td><span class="badge text-bg-warning">Střední</span></td></tr>
+          <tr><td data-order="2024-11-16">16. 11. 2024</td><td>Karlštejn a Velká Amerika</td><td>Český kras</td><td>13.2</td><td>360</td><td><span class="badge text-bg-success">Lehká</span></td></tr>
+          <tr><td data-order="2024-11-30">30. 11. 2024</td><td>Svatý Jan pod Skalou</td><td>Český kras</td><td>12</td><td>330</td><td><span class="badge text-bg-success">Lehká</span></td></tr>
+          <tr><td data-order="2024-12-14">14. 12. 2024</td><td>Kozákov – adventní výstup</td><td>Podkrkonoší</td><td>11.6</td><td>540</td><td><span class="badge text-bg-warning">Střední</span></td></tr>
+          <tr><td data-order="2025-01-11">11. 1. 2025</td><td>Luční bouda na sněžnicích</td><td>Krkonoše</td><td>13.9</td><td>780</td><td><span class="badge text-bg-danger">Náročná</span></td></tr>
+          <tr><td data-order="2025-01-25">25. 1. 2025</td><td>Smrk – Lukšinec – Knehyně</td><td>Beskydy</td><td>18.1</td><td>1150</td><td><span class="badge text-bg-danger">Náročná</span></td></tr>
+          <tr><td data-order="2025-02-08">8. 2. 2025</td><td>Kozí hřbety</td><td>Krkonoše</td><td>12.4</td><td>690</td><td><span class="badge text-bg-danger">Náročná</span></td></tr>
+          <tr><td data-order="2025-02-22">22. 2. 2025</td><td>Javorový vrch</td><td>Beskydy</td><td>10.8</td><td>680</td><td><span class="badge text-bg-warning">Střední</span></td></tr>
+          <tr><td data-order="2025-03-08">8. 3. 2025</td><td>Tišice – Mělník po Labi</td><td>Polabí</td><td>19.5</td><td>120</td><td><span class="badge text-bg-success">Lehká</span></td></tr>
+          <tr><td data-order="2025-03-22">22. 3. 2025</td><td>Brdatka a Koníček</td><td>Křivoklátsko</td><td>14.3</td><td>450</td><td><span class="badge text-bg-warning">Střední</span></td></tr>
+          <tr><td data-order="2025-04-05">5. 4. 2025</td><td>Adršpašské skály</td><td>Broumovsko</td><td>10.2</td><td>280</td><td><span class="badge text-bg-success">Lehká</span></td></tr>
+          <tr><td data-order="2025-04-19">19. 4. 2025</td><td>Broumovské stěny – Hvězda</td><td>Broumovsko</td><td>15.7</td><td>520</td><td><span class="badge text-bg-warning">Střední</span></td></tr>
+          <tr><td data-order="2025-05-03">3. 5. 2025</td><td>Bezděz</td><td>Máchův kraj</td><td>16.1</td><td>410</td><td><span class="badge text-bg-warning">Střední</span></td></tr>
+          <tr><td data-order="2025-05-17">17. 5. 2025</td><td>Velký Šišák a Kaliště</td><td>Českomoravská vrchovina</td><td>12.7</td><td>330</td><td><span class="badge text-bg-success">Lehká</span></td></tr>
+          <tr><td data-order="2025-05-31">31. 5. 2025</td><td>Žďárské vrchy – Devět skal</td><td>Žďárské vrchy</td><td>14.6</td><td>420</td><td><span class="badge text-bg-warning">Střední</span></td></tr>
+          <tr><td data-order="2025-06-14">14. 6. 2025</td><td>Ostružná – Šerák – Keprník</td><td>Jeseníky</td><td>17.9</td><td>860</td><td><span class="badge text-bg-danger">Náročná</span></td></tr>
+          <tr><td data-order="2025-06-28">28. 6. 2025</td><td>Vysoká hole a Velký kotel</td><td>Jeseníky</td><td>20.3</td><td>1040</td><td><span class="badge text-bg-danger">Náročná</span></td></tr>
+          <tr><td data-order="2025-07-12">12. 7. 2025</td><td>Rysy (výlet do Tater)</td><td>Vysoké Tatry</td><td>18.4</td><td>1250</td><td><span class="badge text-bg-danger">Náročná</span></td></tr>
+          <tr><td data-order="2025-07-13">13. 7. 2025</td><td>Kriváň</td><td>Vysoké Tatry</td><td>15.2</td><td>1390</td><td><span class="badge text-bg-danger">Náročná</span></td></tr>
+          <tr><td data-order="2025-07-26">26. 7. 2025</td><td>Třístoličník</td><td>Šumava</td><td>14.8</td><td>540</td><td><span class="badge text-bg-warning">Střední</span></td></tr>
+          <tr><td data-order="2025-08-09">9. 8. 2025</td><td>Velký Javor</td><td>Šumava (Bavorsko)</td><td>16.6</td><td>820</td><td><span class="badge text-bg-danger">Náročná</span></td></tr>
+          <tr><td data-order="2025-08-23">23. 8. 2025</td><td>Ještěd – Ještědka a Hlubocký hřbet</td><td>Ještědský hřbet</td><td>13.1</td><td>610</td><td><span class="badge text-bg-warning">Střední</span></td></tr>
+          <tr><td data-order="2025-09-06">6. 9. 2025</td><td>Hřebenovka Krušných hor</td><td>Krušné hory</td><td>22.7</td><td>640</td><td><span class="badge text-bg-danger">Náročná</span></td></tr>
+          <tr><td data-order="2025-09-20">20. 9. 2025</td><td>Tiské stěny</td><td>Labské pískovce</td><td>8.9</td><td>210</td><td><span class="badge text-bg-success">Lehká</span></td></tr>
+          <tr><td data-order="2025-10-04">4. 10. 2025</td><td>Děčínský Sněžník</td><td>Labské pískovce</td><td>10.5</td><td>370</td><td><span class="badge text-bg-success">Lehká</span></td></tr>
+          <tr><td data-order="2025-10-18">18. 10. 2025</td><td>Sněžka podzimní – Obří důl</td><td>Krkonoše</td><td>16.3</td><td>1020</td><td><span class="badge text-bg-danger">Náročná</span></td></tr>
+          <tr><td data-order="2025-11-01">1. 11. 2025</td><td>Kraví hora a Babí lom</td><td>Drahanská vrchovina</td><td>11.9</td><td>390</td><td><span class="badge text-bg-success">Lehká</span></td></tr>
+          <tr><td data-order="2025-11-15">15. 11. 2025</td><td>Macocha a Pustý žleb</td><td>Moravský kras</td><td>13.4</td><td>350</td><td><span class="badge text-bg-success">Lehká</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </main>
+  <footer class="py-4 mt-5 text-center">
+    <i class="bi bi-triangle-half"></i> Na hřebenech &copy; 2026 – semestrální práce
+  </footer>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="https://cdn.datatables.net/2.1.8/js/dataTables.min.js"></script>
+  <script src="https://cdn.datatables.net/2.1.8/js/dataTables.bootstrap5.min.js"></script>
+  <script>
+    new DataTable('#tabulka', {
+      language: {
+        url: 'https://cdn.datatables.net/plug-ins/2.1.8/i18n/cs.json',
+        searchPlaceholder: 'Hledat túru'
+      }
+    });
+  </script>
 </body>
 </html>
