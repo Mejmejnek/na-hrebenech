@@ -1,23 +1,19 @@
-# Wireframe homepage – mobilní zobrazení (smartphone ~390 px)
+# Wireframe homepage - mobil
 
-Obrázek: `wireframe-mobil.png` (vytvořeno ve Figmě, jednoduché tvary).
+Obrázek: `wireframe-mobil.png` (udělané ve Figmě).
 
-Na mobilu je stránka v jednom sloupci a jednotlivé bloky jdou shora dolů:
+Na mobilu je všechno v jednom sloupci pod sebou:
 
-1. **Hlavička (navbar)**: vlevo logo, tedy ikona hor a textový název „Na hřebenech“, vpravo hamburger.
-   Po kliknutí se rozbalí menu se 7 položkami s ikonami: Úvod, O mně, Deník túr, Výbava, Galerie, Přihláška, Kontakt.
-   Hlavička zůstává při scrollování přichycená nahoře (sticky).
-2. **Carousel**: je hned pod menu a zabírá celou šířku. Střídají se v něm 4 obrázky hor. Přes obrázek je nadpis a tlačítko
-   na podstránku, po stranách šipky a dole indikátory snímků. Na mobilu je carousel nižší a delší popisek se skryje.
-3. **Breadcrumb**: drobečková navigace ukazuje, kde se uživatel na webu nachází (Úvod › …).
-4. **Úvodní text a tlačítka**: nadpis H1 a krátký odstavec o webu. Pod nimi je plné tlačítko „Prohlédnout deník“,
-   obrysové tlačítko „Příští výprava“, které otevře modální okno s detailem, a textový odkaz.
-5. **Statistiky**: mřížka 2×2 karet s čísly (počet túr, kilometry, převýšení, oblasti). Na desktopu jsou vedle textu, na mobilu pod ním.
-6. **Karty sekcí**: na mobilu jsou 3 karty pod sebou, na desktopu vedle sebe. Každá karta má obrázek, nadpis s ikonou,
-   krátký text a malé tlačítko.
-7. **Upozornění (alert)**: zvýrazněný box s ikonou, který připomíná kontrolu počasí před túrou.
-8. **Patička**: copyright, odkazy (Bootstrap, DataTables) a odkaz „Nahoru“. Na mobilu je obsah zarovnaný na střed pod sebou.
+1. **Hlavička** - vlevo logo (název webu), vpravo tlačítko menu (hamburger). Po kliknutí se ukáže menu se 7 položkami.
+2. **Carousel** - obrázky hor, které se střídají, a přes ně nadpis a krátký text.
+3. **Drobečková navigace** - ukazuje, na jaké stránce jsem.
+4. **Nadpis a text** - krátké představení webu.
+5. **Dvě tlačítka** - „Seznam túr“ a „Příští výlet“ (otevře modální okno).
+6. **Čísla** - 4 boxy (počet túr, km, pohoří, roky). Na mobilu jsou 2 vedle sebe.
+7. **Karty** - 3 karty s obrázkem, nadpisem a tlačítkem. Na mobilu jsou pod sebou.
+8. **Upozornění** - žlutý box s upozorněním na počasí.
+9. **Patička** - copyright.
 
-## Desktop (1440 px) – bonus
+## Desktop (navíc)
 
-Obrázek: `wireframe-desktop.png`. Na desktopu je menu rozbalené vedle loga (7 položek v řadě) a carousel jde přes celou šířku. Text s tlačítky je vlevo a mřížka 2×2 se statistikami vpravo vedle něj. Tři karty sekcí jsou vedle sebe, pod nimi upozornění a patička.
+Obrázek: `wireframe-desktop.png`. Na počítači je menu vidět celé vedle loga, 4 boxy s čísly jsou v jedné řadě a 3 karty vedle sebe.
