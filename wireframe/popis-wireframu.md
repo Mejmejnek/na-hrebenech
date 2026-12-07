@@ -17,3 +17,7 @@ Na mobilu je stránka v jednom sloupci a jednotlivé bloky jdou shora dolů:
    krátký text a malé tlačítko.
 7. **Upozornění (alert)**: zvýrazněný box s ikonou, který připomíná kontrolu počasí před túrou.
 8. **Patička**: copyright, odkazy (Bootstrap, DataTables) a odkaz „Nahoru“. Na mobilu je obsah zarovnaný na střed pod sebou.
+
+## Desktop (1440 px) – bonus
+
+Obrázek: `wireframe-desktop.png`. Na desktopu je menu rozbalené vedle loga (7 položek v řadě) a carousel jde přes celou šířku. Text s tlačítky je vlevo a mřížka 2×2 se statistikami vpravo vedle něj. Tři karty sekcí jsou vedle sebe, pod nimi upozornění a patička.
