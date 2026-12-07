@@ -1,11 +1,16 @@
-# Na hřebenech – semestrální projekt (Bootstrap 5)
+# Na hřebenech - semestrální práce
 
-Responzivní web o pěší turistice po českých horách.
+Web o turistice udělaný v Bootstrapu 5.
 
-- **Online:** https://na-hrebenech.vercel.app/ (záloha: https://mejmejnek.github.io/na-hrebenech/)
-- Technologie: Bootstrap 5.3, Bootstrap Icons, DataTables 2 (styling Bootstrap 5), jQuery
-- Stránky: Úvod (carousel, modal), O mně (accordion, progress), Deník túr (DataTable 58 záznamů + modal detail),
-  Výbava (4 taby, popovery), Galerie (karty, filtr, modal), Přihláška (formulář 19 polí), Kontakt (FAQ)
-- Wireframe mobilní homepage: `wireframe/` (PNG + popis struktury), zdroj ve Figmě: https://www.figma.com/design/qL8a7TotRD3bXfvoEGnVPp
+Online: https://na-hrebenech.vercel.app/
 
-Spuštění lokálně: otevřít `index.html` v prohlížeči (knihovny se načítají z CDN).
+Stránky:
+- Úvod - carousel, tlačítka, modální okno, karty
+- O mně - text a seznam
+- Túry - tabulka DataTables (55 záznamů, stránkování, řazení, hledání)
+- Výbava - 3 záložky (taby)
+- Galerie - obrázky v kartách
+- Přihláška - formulář
+- Kontakt
+
+Wireframe homepage pro mobil je ve složce `wireframe/`.

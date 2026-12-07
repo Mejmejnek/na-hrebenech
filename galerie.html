@@ -1,161 +1,91 @@
 <!DOCTYPE html>
 <html lang="cs">
 <head>
-  <meta charset="utf-8">
+  <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Galerie | Na hřebenech</title>
-  <meta name="description" content="Na hřebenech – osobní web o turistice po českých horách: deník túr, výbava, galerie a společné výpravy.">
-  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Bitter:wght@600;800&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+  <title>Galerie - Na hřebenech</title>
+  <link rel="icon" href="img/favicon.svg">
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
   <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
   <link href="css/style.css" rel="stylesheet">
 </head>
 <body>
-  <nav class="navbar navbar-expand-lg navbar-dark navbar-nh sticky-top shadow-sm">
-    <div class="container">
-      <a class="navbar-brand brand-text" href="index.html"><i class="bi bi-triangle-half me-1"></i>Na hřebenech<small>turistický deník</small></a>
-      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Otevřít menu">
-        <span class="navbar-toggler-icon"></span>
-      </button>
-      <div class="collapse navbar-collapse" id="mainNav">
-        <ul class="navbar-nav ms-auto">
-          <li class="nav-item"><a class="nav-link" href="index.html"><i class="bi bi-house-door me-1"></i>Úvod</a></li>
-          <li class="nav-item"><a class="nav-link" href="o-mne.html"><i class="bi bi-person me-1"></i>O mně</a></li>
-          <li class="nav-item"><a class="nav-link" href="tury.html"><i class="bi bi-journal-text me-1"></i>Deník túr</a></li>
-          <li class="nav-item"><a class="nav-link" href="vybava.html"><i class="bi bi-backpack me-1"></i>Výbava</a></li>
-          <li class="nav-item"><a class="nav-link active" aria-current="page" href="galerie.html"><i class="bi bi-images me-1"></i>Galerie</a></li>
-          <li class="nav-item"><a class="nav-link" href="vyprava.html"><i class="bi bi-pencil-square me-1"></i>Přihláška</a></li>
-          <li class="nav-item"><a class="nav-link" href="kontakt.html"><i class="bi bi-envelope me-1"></i>Kontakt</a></li>
-        </ul>
-      </div>
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-success">
+  <div class="container">
+    <a class="navbar-brand logo" href="index.html"><i class="bi bi-triangle"></i> Na hřebenech</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="menu">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="index.html"><i class="bi bi-house"></i> Úvod</a></li>
+        <li class="nav-item"><a class="nav-link" href="o-mne.html"><i class="bi bi-person"></i> O mně</a></li>
+        <li class="nav-item"><a class="nav-link" href="tury.html"><i class="bi bi-table"></i> Túry</a></li>
+        <li class="nav-item"><a class="nav-link" href="vybava.html"><i class="bi bi-backpack"></i> Výbava</a></li>
+        <li class="nav-item"><a class="nav-link active" href="galerie.html"><i class="bi bi-image"></i> Galerie</a></li>
+        <li class="nav-item"><a class="nav-link" href="prihlaska.html"><i class="bi bi-pencil"></i> Přihláška</a></li>
+        <li class="nav-item"><a class="nav-link" href="kontakt.html"><i class="bi bi-envelope"></i> Kontakt</a></li>
+      </ul>
     </div>
+  </div>
+</nav>
+
+<div class="container mt-3">
+  <nav aria-label="breadcrumb">
+    <ol class="breadcrumb">
+      <li class="breadcrumb-item"><a href="index.html">Úvod</a></li>
+      <li class="breadcrumb-item active">Galerie</li>
+    </ol>
   </nav>
-  <header class="page-header">
-    <div class="container">
-      <nav aria-label="breadcrumb"><ol class="breadcrumb mb-2"><li class="breadcrumb-item"><a href="index.html">Úvod</a></li><li class="breadcrumb-item active" aria-current="page">Galerie</li></ol></nav>
-      <h1 class="display-5 fw-bold">Galerie</h1>
-      <p class="lead mb-0">Ilustrace míst, kde jsem byl. Kliknutím otevřeš detail.</p>
-    </div>
-  </header>
+</div>
 
-  <main class="container my-5">
-    <div class="btn-group mb-4 flex-wrap" role="group" aria-label="Filtr galerie">
-      <button type="button" class="btn btn-primary" data-filter="vse">Vše</button>
-      <button type="button" class="btn btn-outline-primary" data-filter="Krkonoše">Krkonoše</button>
-      <button type="button" class="btn btn-outline-primary" data-filter="Jeseníky">Jeseníky</button>
-      <button type="button" class="btn btn-outline-primary" data-filter="Beskydy">Beskydy</button>
-      <button type="button" class="btn btn-outline-primary" data-filter="Šumava">Šumava</button>
-    </div>
-    <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-4" id="galleryGrid">
-      <div class="col" data-region="Krkonoše">
-        <div class="card h-100">
-          <img src="img/hory-rano.svg" class="card-img-top" alt="Východ slunce nad Krkonošemi">
-          <div class="card-body">
-            <h2 class="h6 card-title">Východ slunce nad Krkonošemi</h2>
-            <p class="card-text small text-muted"><i class="bi bi-geo-alt"></i> Krkonoše · červenec 2024</p>
-            <button type="button" class="btn btn-sm btn-outline-secondary" data-bs-toggle="modal" data-bs-target="#photoModal" data-img="img/hory-rano.svg" data-title="Východ slunce nad Krkonošemi" data-meta="Krkonoše · červenec 2024" data-text="Vstávali jsme ve 3:30 na Luční boudě, abychom stihli východ slunce na Studniční hoře."><i class="bi bi-zoom-in"></i> Detail</button>
-          </div>
-        </div>
-      </div>
-      <div class="col" data-region="Jeseníky">
-        <div class="card h-100">
-          <img src="img/hory-den.svg" class="card-img-top" alt="Letní hřebenovka">
-          <div class="card-body">
-            <h2 class="h6 card-title">Letní hřebenovka</h2>
-            <p class="card-text small text-muted"><i class="bi bi-geo-alt"></i> Jeseníky · červen 2025</p>
-            <button type="button" class="btn btn-sm btn-outline-secondary" data-bs-toggle="modal" data-bs-target="#photoModal" data-img="img/hory-den.svg" data-title="Letní hřebenovka" data-meta="Jeseníky · červen 2025" data-text="Cesta z Ovčárny na Praděd – zelené louky, vítr a kamzíci ve Velkém kotli."><i class="bi bi-zoom-in"></i> Detail</button>
-          </div>
-        </div>
-      </div>
-      <div class="col" data-region="Beskydy">
-        <div class="card h-100">
-          <img src="img/hory-vecer.svg" class="card-img-top" alt="Západ nad Beskydami">
-          <div class="card-body">
-            <h2 class="h6 card-title">Západ nad Beskydami</h2>
-            <p class="card-text small text-muted"><i class="bi bi-geo-alt"></i> Beskydy · únor 2024</p>
-            <button type="button" class="btn btn-sm btn-outline-secondary" data-bs-toggle="modal" data-bs-target="#photoModal" data-img="img/hory-vecer.svg" data-title="Západ nad Beskydami" data-meta="Beskydy · únor 2024" data-text="Sestup z Lysé hory za soumraku, čelovky jsme zapnuli až v lese."><i class="bi bi-zoom-in"></i> Detail</button>
-          </div>
-        </div>
-      </div>
-      <div class="col" data-region="Krkonoše">
-        <div class="card h-100">
-          <img src="img/hory-zima.svg" class="card-img-top" alt="Zimní Sněžka">
-          <div class="card-body">
-            <h2 class="h6 card-title">Zimní Sněžka</h2>
-            <p class="card-text small text-muted"><i class="bi bi-geo-alt"></i> Krkonoše · leden 2024</p>
-            <button type="button" class="btn btn-sm btn-outline-secondary" data-bs-toggle="modal" data-bs-target="#photoModal" data-img="img/hory-zima.svg" data-title="Zimní Sněžka" data-meta="Krkonoše · leden 2024" data-text="První túra, se kterou to celé začalo. Námraza, mlha a −12 °C."><i class="bi bi-zoom-in"></i> Detail</button>
-          </div>
-        </div>
-      </div>
-      <div class="col" data-region="Krkonoše">
-        <div class="card h-100">
-          <img src="img/hory-mlha.svg" class="card-img-top" alt="Inverze">
-          <div class="card-body">
-            <h2 class="h6 card-title">Inverze</h2>
-            <p class="card-text small text-muted"><i class="bi bi-geo-alt"></i> Krkonoše · říjen 2025</p>
-            <button type="button" class="btn btn-sm btn-outline-secondary" data-bs-toggle="modal" data-bs-target="#photoModal" data-img="img/hory-mlha.svg" data-title="Inverze" data-meta="Krkonoše · říjen 2025" data-text="Moře mraků pod námi, nad námi modré nebe. Nejlepší podzimní den."><i class="bi bi-zoom-in"></i> Detail</button>
-          </div>
-        </div>
-      </div>
-      <div class="col" data-region="Šumava">
-        <div class="card h-100">
-          <img src="img/hory-podzim.svg" class="card-img-top" alt="Podzimní Šumava">
-          <div class="card-body">
-            <h2 class="h6 card-title">Podzimní Šumava</h2>
-            <p class="card-text small text-muted"><i class="bi bi-geo-alt"></i> Šumava · září 2024</p>
-            <button type="button" class="btn btn-sm btn-outline-secondary" data-bs-toggle="modal" data-bs-target="#photoModal" data-img="img/hory-podzim.svg" data-title="Podzimní Šumava" data-meta="Šumava · září 2024" data-text="Barvy lesa kolem Plešného jezera v půlce září."><i class="bi bi-zoom-in"></i> Detail</button>
-          </div>
-        </div>
+<div class="container">
+  <h1>Galerie</h1>
+  <div class="row">
+    <div class="col-md-4 mb-3">
+      <div class="card">
+        <img src="img/hory-rano.svg" class="card-img-top" alt="Krkonoše ráno">
+        <div class="card-body"><p class="card-text">Krkonoše ráno</p></div>
       </div>
     </div>
-  </main>
-
-  <div class="modal fade" id="photoModal" tabindex="-1" aria-labelledby="photoModalLabel" aria-hidden="true">
-    <div class="modal-dialog modal-xl modal-dialog-centered">
-      <div class="modal-content">
-        <div class="modal-header">
-          <h2 class="modal-title h5" id="photoModalLabel"></h2>
-          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Zavřít"></button>
-        </div>
-        <div class="modal-body">
-          <img src="" class="img-fluid rounded w-100" alt="" id="photoModalImg">
-          <p class="mt-3 mb-1 text-muted" id="photoModalMeta"></p>
-          <p class="mb-0" id="photoModalText"></p>
-        </div>
+    <div class="col-md-4 mb-3">
+      <div class="card">
+        <img src="img/hory-den.svg" class="card-img-top" alt="Jeseníky">
+        <div class="card-body"><p class="card-text">Jeseníky</p></div>
+      </div>
+    </div>
+    <div class="col-md-4 mb-3">
+      <div class="card">
+        <img src="img/hory-vecer.svg" class="card-img-top" alt="Beskydy večer">
+        <div class="card-body"><p class="card-text">Beskydy večer</p></div>
+      </div>
+    </div>
+    <div class="col-md-4 mb-3">
+      <div class="card">
+        <img src="img/hory-zima.svg" class="card-img-top" alt="Sněžka v zimě">
+        <div class="card-body"><p class="card-text">Sněžka v zimě</p></div>
+      </div>
+    </div>
+    <div class="col-md-4 mb-3">
+      <div class="card">
+        <img src="img/hory-mlha.svg" class="card-img-top" alt="Inverze">
+        <div class="card-body"><p class="card-text">Inverze</p></div>
+      </div>
+    </div>
+    <div class="col-md-4 mb-3">
+      <div class="card">
+        <img src="img/hory-podzim.svg" class="card-img-top" alt="Šumava na podzim">
+        <div class="card-body"><p class="card-text">Šumava na podzim</p></div>
       </div>
     </div>
   </div>
-  <footer class="py-4 mt-5">
-    <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-2">
-      <span><i class="bi bi-triangle-half"></i> Na hřebenech &copy; 2026 – semestrální projekt</span>
-      <span>
-        <a href="https://getbootstrap.com/" target="_blank" rel="noopener">Bootstrap 5</a> ·
-        <a href="https://datatables.net/" target="_blank" rel="noopener">DataTables</a> ·
-        <a href="#" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;"><i class="bi bi-arrow-up-circle"></i> Nahoru</a>
-      </span>
-    </div>
-  </footer>
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-  <script>
-    // Naplní modal galerie daty z tlačítka, které ho otevřelo
-    document.getElementById('photoModal').addEventListener('show.bs.modal', e => {
-      const b = e.relatedTarget;
-      document.getElementById('photoModalLabel').textContent = b.dataset.title;
-      const img = document.getElementById('photoModalImg');
-      img.src = b.dataset.img; img.alt = b.dataset.title;
-      document.getElementById('photoModalMeta').innerHTML = '<i class="bi bi-geo-alt"></i> ' + b.dataset.meta;
-      document.getElementById('photoModalText').textContent = b.dataset.text;
-    });
-    // Filtr galerie podle pohoří
-    document.querySelectorAll('[data-filter]').forEach(btn => btn.addEventListener('click', () => {
-      document.querySelectorAll('[data-filter]').forEach(b => b.classList.replace('btn-primary', 'btn-outline-primary'));
-      btn.classList.replace('btn-outline-primary', 'btn-primary');
-      const f = btn.dataset.filter;
-      document.querySelectorAll('#galleryGrid > .col').forEach(c => c.classList.toggle('d-none', f !== 'vse' && c.dataset.region !== f));
-    }));
-  </script>
+</div>
+
+<footer class="bg-dark text-white text-center p-3 mt-5">
+  Na hřebenech &copy; 2026 - semestrální práce
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>

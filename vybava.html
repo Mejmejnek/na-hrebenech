@@ -1,114 +1,89 @@
 <!DOCTYPE html>
 <html lang="cs">
 <head>
-  <meta charset="utf-8">
+  <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Výbava | Na hřebenech</title>
-  <meta name="description" content="Na hřebenech – osobní web o turistice po českých horách: deník túr, výbava, galerie a společné výpravy.">
-  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Bitter:wght@600;800&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+  <title>Výbava - Na hřebenech</title>
+  <link rel="icon" href="img/favicon.svg">
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
   <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
   <link href="css/style.css" rel="stylesheet">
 </head>
 <body>
-  <nav class="navbar navbar-expand-lg navbar-dark navbar-nh sticky-top shadow-sm">
-    <div class="container">
-      <a class="navbar-brand brand-text" href="index.html"><i class="bi bi-triangle-half me-1"></i>Na hřebenech<small>turistický deník</small></a>
-      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Otevřít menu">
-        <span class="navbar-toggler-icon"></span>
-      </button>
-      <div class="collapse navbar-collapse" id="mainNav">
-        <ul class="navbar-nav ms-auto">
-          <li class="nav-item"><a class="nav-link" href="index.html"><i class="bi bi-house-door me-1"></i>Úvod</a></li>
-          <li class="nav-item"><a class="nav-link" href="o-mne.html"><i class="bi bi-person me-1"></i>O mně</a></li>
-          <li class="nav-item"><a class="nav-link" href="tury.html"><i class="bi bi-journal-text me-1"></i>Deník túr</a></li>
-          <li class="nav-item"><a class="nav-link active" aria-current="page" href="vybava.html"><i class="bi bi-backpack me-1"></i>Výbava</a></li>
-          <li class="nav-item"><a class="nav-link" href="galerie.html"><i class="bi bi-images me-1"></i>Galerie</a></li>
-          <li class="nav-item"><a class="nav-link" href="vyprava.html"><i class="bi bi-pencil-square me-1"></i>Přihláška</a></li>
-          <li class="nav-item"><a class="nav-link" href="kontakt.html"><i class="bi bi-envelope me-1"></i>Kontakt</a></li>
-        </ul>
-      </div>
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-success">
+  <div class="container">
+    <a class="navbar-brand logo" href="index.html"><i class="bi bi-triangle"></i> Na hřebenech</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="menu">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="index.html"><i class="bi bi-house"></i> Úvod</a></li>
+        <li class="nav-item"><a class="nav-link" href="o-mne.html"><i class="bi bi-person"></i> O mně</a></li>
+        <li class="nav-item"><a class="nav-link" href="tury.html"><i class="bi bi-table"></i> Túry</a></li>
+        <li class="nav-item"><a class="nav-link active" href="vybava.html"><i class="bi bi-backpack"></i> Výbava</a></li>
+        <li class="nav-item"><a class="nav-link" href="galerie.html"><i class="bi bi-image"></i> Galerie</a></li>
+        <li class="nav-item"><a class="nav-link" href="prihlaska.html"><i class="bi bi-pencil"></i> Přihláška</a></li>
+        <li class="nav-item"><a class="nav-link" href="kontakt.html"><i class="bi bi-envelope"></i> Kontakt</a></li>
+      </ul>
     </div>
+  </div>
+</nav>
+
+<div class="container mt-3">
+  <nav aria-label="breadcrumb">
+    <ol class="breadcrumb">
+      <li class="breadcrumb-item"><a href="index.html">Úvod</a></li>
+      <li class="breadcrumb-item active">Výbava</li>
+    </ol>
   </nav>
-  <header class="page-header">
-    <div class="container">
-      <nav aria-label="breadcrumb"><ol class="breadcrumb mb-2"><li class="breadcrumb-item"><a href="index.html">Úvod</a></li><li class="breadcrumb-item active" aria-current="page">Výbava</li></ol></nav>
-      <h1 class="display-5 fw-bold">Výbava</h1>
-      <p class="lead mb-0">Co nosím v batohu. Odškrtávej si položky při balení.</p>
-    </div>
-  </header>
+</div>
 
-  <main class="container my-5">
-    <ul class="nav nav-tabs" id="gearTabs" role="tablist">
-      <li class="nav-item" role="presentation"><button class="nav-link active" id="leto-tab" data-bs-toggle="tab" data-bs-target="#leto" type="button" role="tab" aria-controls="leto" aria-selected="true"><i class="bi bi-sun"></i> Léto</button></li>
-      <li class="nav-item" role="presentation"><button class="nav-link" id="zima-tab" data-bs-toggle="tab" data-bs-target="#zima" type="button" role="tab" aria-controls="zima" aria-selected="false"><i class="bi bi-snow"></i> Zima</button></li>
-      <li class="nav-item" role="presentation"><button class="nav-link" id="vicedenni-tab" data-bs-toggle="tab" data-bs-target="#vicedenni" type="button" role="tab" aria-controls="vicedenni" aria-selected="false"><i class="bi bi-moon-stars"></i> Vícedenní</button></li>
-      <li class="nav-item" role="presentation"><button class="nav-link" id="lekarnicka-tab" data-bs-toggle="tab" data-bs-target="#lekarnicka" type="button" role="tab" aria-controls="lekarnicka" aria-selected="false"><i class="bi bi-bandaid"></i> Lékárnička</button></li>
-    </ul>
-    <div class="tab-content bg-white border border-top-0 rounded-bottom p-4" id="gearTabsContent">
-      <div class="tab-pane fade show active" id="leto" role="tabpanel" aria-labelledby="leto-tab" tabindex="0">
-        <div class="row g-4">
-          <div class="col-md-7"><h2 class="h4">Jednodenní letní túra</h2>
-            <ul class="list-group list-group-flush"><li class="list-group-item"><input class="form-check-input me-2" type="checkbox" id="l0"><label class="form-check-label" for="l0">Batoh 20–30 l s bederním pásem</label></li><li class="list-group-item"><input class="form-check-input me-2" type="checkbox" id="l1"><label class="form-check-label" for="l1">Trekové boty nebo trailovky</label></li><li class="list-group-item"><input class="form-check-input me-2" type="checkbox" id="l2"><label class="form-check-label" for="l2">Funkční triko + náhradní</label></li><li class="list-group-item"><input class="form-check-input me-2" type="checkbox" id="l3"><label class="form-check-label" for="l3">Lehká větrovka / pláštěnka</label></li><li class="list-group-item"><input class="form-check-input me-2" type="checkbox" id="l4"><label class="form-check-label" for="l4">1,5 l vody, iontový nápoj</label></li><li class="list-group-item"><input class="form-check-input me-2" type="checkbox" id="l5"><label class="form-check-label" for="l5">Svačina a tyčinky</label></li><li class="list-group-item"><input class="form-check-input me-2" type="checkbox" id="l6"><label class="form-check-label" for="l6">Opalovací krém, kšiltovka, brýle</label></li><li class="list-group-item"><input class="form-check-input me-2" type="checkbox" id="l7"><label class="form-check-label" for="l7">Mapa offline v telefonu + powerbanka</label></li></ul>
-          </div>
-          <div class="col-md-5"><div class="alert alert-info"><i class="bi bi-lightbulb"></i> <strong>Tip:</strong> I v létě na hřebeni fouká. Větrovka váží 200 g a zachrání den.</div>
-            <p>Hmotnost sbaleného batohu: <span class="badge text-bg-success">cca 5 kg</span></p></div>
-        </div>
-      </div>
-      <div class="tab-pane fade" id="zima" role="tabpanel" aria-labelledby="zima-tab" tabindex="0">
-        <div class="row g-4">
-          <div class="col-md-7"><h2 class="h4">Zimní túra</h2>
-            <ul class="list-group list-group-flush"><li class="list-group-item"><input class="form-check-input me-2" type="checkbox" id="z0"><label class="form-check-label" for="z0">Nepromokavé zimní boty</label></li><li class="list-group-item"><input class="form-check-input me-2" type="checkbox" id="z1"><label class="form-check-label" for="z1">Nesmeky nebo mačky</label></li><li class="list-group-item"><input class="form-check-input me-2" type="checkbox" id="z2"><label class="form-check-label" for="z2">Trekové hole s talířky</label></li><li class="list-group-item"><input class="form-check-input me-2" type="checkbox" id="z3"><label class="form-check-label" for="z3">Tři vrstvy: merino, fleece, softshell</label></li><li class="list-group-item"><input class="form-check-input me-2" type="checkbox" id="z4"><label class="form-check-label" for="z4">Péřová bunda do batohu</label></li><li class="list-group-item"><input class="form-check-input me-2" type="checkbox" id="z5"><label class="form-check-label" for="z5">Dvoje rukavice, čepice, buff</label></li><li class="list-group-item"><input class="form-check-input me-2" type="checkbox" id="z6"><label class="form-check-label" for="z6">Termoska s čajem</label></li><li class="list-group-item"><input class="form-check-input me-2" type="checkbox" id="z7"><label class="form-check-label" for="z7">Čelovka – v zimě se stmívá v 16:00</label></li><li class="list-group-item"><input class="form-check-input me-2" type="checkbox" id="z8"><label class="form-check-label" for="z8">Sněžnice (když je prašan)</label></li></ul>
-          </div>
-          <div class="col-md-5"><div class="alert alert-danger"><i class="bi bi-exclamation-octagon"></i> <strong>Pozor:</strong> Na hřebenech hrozí laviny. Sleduj lavinovou předpověď Horské služby.</div>
-            <p>Hmotnost sbaleného batohu: <span class="badge text-bg-warning">cca 8 kg</span></p></div>
-        </div>
-      </div>
-      <div class="tab-pane fade" id="vicedenni" role="tabpanel" aria-labelledby="vicedenni-tab" tabindex="0">
-        <h2 class="h4">Vícedenní přechod s noclehem na chatách</h2>
-        <p>Na vícedenní trasy beru batoh 40 l. Spím na chatách, takže stačí spacák-vložka a hygiena.</p>
-        <table class="table table-sm table-bordered w-auto">
-          <thead class="table-light"><tr><th>Věc</th><th>Hmotnost</th></tr></thead>
-          <tbody>
-            <tr><td>Batoh 40 l</td><td>1 200 g</td></tr>
-            <tr><td>Spacák-vložka</td><td>300 g</td></tr>
-            <tr><td>Oblečení na 3 dny</td><td>1 500 g</td></tr>
-            <tr><td>Hygiena, ručník</td><td>400 g</td></tr>
-            <tr><td>Jídlo a voda</td><td>2 500 g</td></tr>
-            <tr class="table-success fw-bold"><td>Celkem</td><td>5 900 g</td></tr>
-          </tbody>
-        </table>
-      </div>
-      <div class="tab-pane fade" id="lekarnicka" role="tabpanel" aria-labelledby="lekarnicka-tab" tabindex="0">
-        <h2 class="h4">Lékárnička do batohu</h2>
-        <ul class="list-group list-group-flush"><li class="list-group-item"><input class="form-check-input me-2" type="checkbox" id="k0"><label class="form-check-label" for="k0">Náplasti a náplasti na puchýře</label></li><li class="list-group-item"><input class="form-check-input me-2" type="checkbox" id="k1"><label class="form-check-label" for="k1">Elastické obinadlo</label></li><li class="list-group-item"><input class="form-check-input me-2" type="checkbox" id="k2"><label class="form-check-label" for="k2">Dezinfekce</label></li><li class="list-group-item"><input class="form-check-input me-2" type="checkbox" id="k3"><label class="form-check-label" for="k3">Lék na bolest a horečku</label></li><li class="list-group-item"><input class="form-check-input me-2" type="checkbox" id="k4"><label class="form-check-label" for="k4">Izotermická fólie</label></li><li class="list-group-item"><input class="form-check-input me-2" type="checkbox" id="k5"><label class="form-check-label" for="k5">Pinzeta na klíšťata</label></li><li class="list-group-item"><input class="form-check-input me-2" type="checkbox" id="k6"><label class="form-check-label" for="k6">Kartička s čísly: 155, 112, Horská služba 1210</label></li></ul>
-      </div>
-    </div>
+<div class="container">
+  <h1>Výbava</h1>
+  <p>Co si beru s sebou na túru.</p>
 
-    <h2 class="mt-5 mb-3">Oblíbené kousky</h2>
-    <div class="row row-cols-1 row-cols-md-3 g-4">
-      <div class="col"><div class="card h-100 text-center p-4"><span class="icon-circle mx-auto mb-2"><i class="bi bi-backpack2"></i></span><h3 class="h6">Batoh 28 l</h3><p class="small text-muted mb-3">Tři roky, padesát túr, pořád drží.</p><button class="btn btn-sm btn-outline-dark" data-bs-toggle="popover" data-bs-trigger="focus" title="Proč ho mám rád" data-bs-content="Větraná záda, kapsy na bederním pásu a místo na hydrovak.">Proč?</button></div></div>
-      <div class="col"><div class="card h-100 text-center p-4"><span class="icon-circle mx-auto mb-2"><i class="bi bi-lightning-charge"></i></span><h3 class="h6">Čelovka 400 lm</h3><p class="small text-muted mb-3">Nabíjení přes USB-C, vydrží celou noc.</p><button class="btn btn-sm btn-outline-dark" data-bs-toggle="popover" data-bs-trigger="focus" title="Proč ji mám rád" data-bs-content="Červené světlo na čtení mapy a zámek proti zapnutí v batohu.">Proč?</button></div></div>
-      <div class="col"><div class="card h-100 text-center p-4"><span class="icon-circle mx-auto mb-2"><i class="bi bi-cup-straw"></i></span><h3 class="h6">Termoska 0,75 l</h3><p class="small text-muted mb-3">Čaj horký i po osmi hodinách.</p><button class="btn btn-sm btn-outline-dark" data-bs-toggle="popover" data-bs-trigger="focus" title="Proč ji mám rád" data-bs-content="Víčko slouží jako hrnek a dá se otevřít v rukavicích.">Proč?</button></div></div>
+  <ul class="nav nav-tabs" role="tablist">
+    <li class="nav-item"><button class="nav-link active" data-bs-toggle="tab" data-bs-target="#leto" type="button">Léto</button></li>
+    <li class="nav-item"><button class="nav-link" data-bs-toggle="tab" data-bs-target="#zima" type="button">Zima</button></li>
+    <li class="nav-item"><button class="nav-link" data-bs-toggle="tab" data-bs-target="#lekarnicka" type="button">Lékárnička</button></li>
+  </ul>
+  <div class="tab-content border border-top-0 p-3">
+    <div class="tab-pane fade show active" id="leto">
+      <ul>
+        <li>batoh</li>
+        <li>pohodlné boty</li>
+        <li>pití (aspoň 1,5 l)</li>
+        <li>svačina</li>
+        <li>bunda proti větru</li>
+        <li>opalovací krém</li>
+      </ul>
     </div>
-  </main>
-  <footer class="py-4 mt-5">
-    <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-2">
-      <span><i class="bi bi-triangle-half"></i> Na hřebenech &copy; 2026 – semestrální projekt</span>
-      <span>
-        <a href="https://getbootstrap.com/" target="_blank" rel="noopener">Bootstrap 5</a> ·
-        <a href="https://datatables.net/" target="_blank" rel="noopener">DataTables</a> ·
-        <a href="#" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;"><i class="bi bi-arrow-up-circle"></i> Nahoru</a>
-      </span>
+    <div class="tab-pane fade" id="zima">
+      <ul>
+        <li>zimní boty</li>
+        <li>nesmeky</li>
+        <li>čepice a rukavice</li>
+        <li>termoska s čajem</li>
+        <li>čelovka</li>
+      </ul>
     </div>
-  </footer>
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-  <script>
-    // Popovery u oblíbených kousků výbavy
-    document.querySelectorAll('[data-bs-toggle="popover"]').forEach(el => new bootstrap.Popover(el));
-  </script>
+    <div class="tab-pane fade" id="lekarnicka">
+      <ul>
+        <li>náplasti</li>
+        <li>obvaz</li>
+        <li>dezinfekce</li>
+        <li>prášky na bolest</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<footer class="bg-dark text-white text-center p-3 mt-5">
+  Na hřebenech &copy; 2026 - semestrální práce
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>
