@@ -1,12 +1,12 @@
 # Wireframe homepage – mobilní zobrazení (smartphone ~390 px)
 
-Obrázek: `wireframe-mobil.png` (vytvořeno ve Figmě jako low-fi skica).
+Obrázek: `wireframe-mobil.png` (vytvořeno ve Figmě, jednoduché tvary).
 
 Na mobilu je stránka v jednom sloupci a jednotlivé bloky jdou shora dolů:
 
 1. **Hlavička (navbar)**: vlevo logo, tedy ikona hor a textový název „Na hřebenech“, vpravo hamburger.
    Po kliknutí se rozbalí menu se 7 položkami s ikonami: Úvod, O mně, Deník túr, Výbava, Galerie, Přihláška, Kontakt.
-   Hlavička zůstává při scrollování přichycená nahoře (sticky). Vpravo na wireframu je i stav s otevřeným menu.
+   Hlavička zůstává při scrollování přichycená nahoře (sticky).
 2. **Carousel**: je hned pod menu a zabírá celou šířku. Střídají se v něm 4 obrázky hor. Přes obrázek je nadpis a tlačítko
    na podstránku, po stranách šipky a dole indikátory snímků. Na mobilu je carousel nižší a delší popisek se skryje.
 3. **Breadcrumb**: drobečková navigace ukazuje, kde se uživatel na webu nachází (Úvod › …).
