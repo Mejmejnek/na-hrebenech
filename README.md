@@ -13,4 +13,4 @@ Stránky:
 - Přihláška - formulář
 - Kontakt
 
-Wireframe homepage pro mobil je ve složce `wireframe/`.
+Wireframe homepage (mobil + desktop) s popisem je v `wireframe/wireframe.pdf`.
