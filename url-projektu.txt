@@ -1,2 +1,3 @@
-URL projektu online: https://mejmejnek.github.io/na-hrebenech/
+URL projektu online: https://na-hrebenech.vercel.app/
+Záložní hosting (GitHub Pages): https://mejmejnek.github.io/na-hrebenech/
 Zdrojový kód (GitHub): https://github.com/Mejmejnek/na-hrebenech
